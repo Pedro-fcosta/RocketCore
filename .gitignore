@@ -1,0 +1,16 @@
+/build*/
+/out/
+/results/
+/.cache/
+/.vs/
+/.idea/
+/.vscode/
+CMakeUserPresets.json
+__pycache__/
+.venv/
+*.pyc
+*.obj
+*.o
+*.exe
+*.pdb
+.DS_Store
